@@ -40,7 +40,7 @@ package body LST_Scheduler is
                                      Burst_Time     => Burst,
                                      Remaining_Time => Burst,
                                      Deadline       => Deadline,
-                                     Is_Completed   => False);
+                                     Is_Completed   => Burst = 0);  -- nothing to run
       else
          Put_Line ("Scheduler capacity reached. Cannot add Task" & Task_ID'Image (ID));
       end if;
